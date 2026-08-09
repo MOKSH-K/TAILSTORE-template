@@ -1,0 +1,259 @@
+.navcolor{
+    background-color: black;
+    font-family: arial;
+}
+.newpad{
+    padding-left: 100px;
+}
+
+.searchbar{
+    color: white;
+    text-decoration: none;
+    
+}
+.home{
+    padding-left: 250px;
+        font-family: Arial, Helvetica, sans-serif;
+    text-decoration: none;
+    color: aliceblue;
+    
+}
+.fonts{
+    font-family: Arial, Helvetica, sans-serif;
+    text-decoration: none;
+    color: aliceblue;
+    padding-left: 15px;
+
+}
+.register{
+    padding-left: 170px;
+}
+.regbutton, .logbutton
+{
+    padding-top: 10px;
+    padding-right: 20px;
+    padding-bottom: 10px;
+    padding-left: 20px;
+    border-radius: 40px;
+    text-decoration: none;
+    color: white;
+    background-color: #ff0042;
+    border-color: #ff0042;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: large;
+    
+}
+.logbutton:hover{
+    color: #ff0042;
+    background-color: black;
+    border-color: #ff0042;
+}
+.regbutton:hover{
+        color: #ff0042;
+    background-color: black;
+    border-color: #ff0042;
+    
+
+}
+
+.image{
+    background-image: url(images/home.jpg);
+    background-size: cover;
+    height: 470px;
+    width: 1269px;
+    color: white;
+    text-align: center;
+
+    
+
+}
+.women{
+    font-size: 60px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.message{
+    font-size: 25px;
+    font-family: Arial, Helvetica, sans-serif;
+    
+}
+.click{
+     padding-top: 10px;
+    padding-right: 20px;
+    padding-bottom: 10px;
+    padding-left: 20px;
+    border-radius: 40px;
+    text-decoration: none;
+    color: white;
+    background-color: #ff0042;
+    border-color: #ff0042;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: large;
+}
+.click:hover{
+    background-color: black;
+    color: white;
+    border-color: white;
+    cursor: pointer;
+}
+.man{
+    background-image: url(images/men.jpg);
+    height: 250px;
+    width: 400px;
+    background-size: cover;
+    border-radius: 5px;
+
+
+}
+.lady{
+    background-image: url(images/lady.jpg);
+    height: 250px;
+    width: 400px;
+    background-size: cover;
+    border-radius: 5px;
+    color: black;
+}
+.access{
+    background-image: url(images/access.jpg);
+    height: 250px;
+    width: 400px;
+    background-size: cover;
+    border-radius: 5px;
+}
+.newbut{
+     padding-top: 5px;
+    padding-right:10px;
+    padding-bottom: 5px;
+    padding-left: 10px;
+    border-radius: 40px;
+    text-decoration: none;
+    color: white;
+    background-color: #ff0042;
+    border-color: #ff0042;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: large;
+
+}
+.people{
+    padding-left: 30px;
+}
+.newbut:hover{
+    color: white;
+    background-color: black;
+    border-color: white;
+    cursor: pointer;
+}
+.products{
+    padding-left: 25px;
+    font-family: arial;
+}
+.jacket{
+    padding-left: 20px;
+    border-radius: 10px;
+}
+.long{
+    padding-left: 20px;
+    border-radius: 10px;
+}
+.suit{
+    padding-left: 20px;
+    border-radius: 10px;
+}
+.black{
+    padding-left: 100px;
+     border-radius: 10px;
+    
+}
+.cartbut{
+     padding-top: 10px;
+    padding-right:80px;
+    padding-bottom: 10px;
+    padding-left: 80px;
+    border-radius: 40px;
+    text-decoration: none;
+    color: white;
+    background-color: #ff0042;
+    border-color: #ff0042;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: large;
+}
+.cartbut:hover{
+    background-color: white;
+    color: #ff0042;
+    border-color: #ff0042;
+    cursor: pointer;
+}
+.shop{
+    background-image: url(images/shop.jpg);
+    height: 450px;
+    width: 1270px;
+    background-size: cover;
+    color: orange;
+    text-align: center;
+    font-size: 30px;
+}
+.shoping{
+     padding-top: 10px;
+    padding-right: 20px;
+    padding-bottom: 10px;
+    padding-left: 20px;
+    border-radius: 40px;
+    text-decoration: none;
+    color: white;
+    background-color: #ff0042;
+    border-color: #ff0042;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+}
+.shoping:hover{
+        background-color: black;
+    color: #ff0042;
+    border-color: #ff0042;
+    cursor: pointer;
+}
+.blog{
+    text-align: center;
+}
+
+.bloghead{
+    font-size: 60px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.blogpar{
+    font-size: 20px;
+}
+.news{
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.email{
+    align-items: center;
+}
+.header{
+    font-family:Arial, Helvetica, sans-serif;
+    text-align: center;
+    padding-left: 120px;
+}
+.naya{
+    text-decoration: none;
+    color: black;
+    font-weight: 100;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    text-align: left;
+    padding-left: 120px;
+}
+.naya:hover{
+    color:#ff0042;
+}
+.policy{
+    text-decoration: none;
+    color: black;
+    font-weight: 100;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    text-align: center;
+    padding-left: 10px;
+    
+
+}
+.policy:hover{
+    color: red
+}
