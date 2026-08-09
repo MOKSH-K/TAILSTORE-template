@@ -1,0 +1,1 @@
+# TAILSTORE-template
